@@ -19,17 +19,17 @@ section p{max-width:510px;font-size:18px;line-height:1.5;margin:24px auto}
 .sound{display:flex;align-items:center;gap:8px;font-size:14px;color:#494756;cursor:pointer;margin-top:18px}.sound input{accent-color:#ea408e;width:17px;height:17px}
 </style>
 <nav><img src="duo1.svg" alt="">PinkSwitch<a href="#install">Скачать бету ↓</a></nav>
-<main><div class="friend ru"></div><div class="friend en"></div><h1 aria-live="polite">Привет!</h1><p>Две раскладки. Один правый Option.</p><button>⌥ Option</button><small>Нажми, чтобы попробовать</small><label class="sound"><input type="checkbox" checked id="sound">Звук клавиши</label><audio preload="auto" src="switch.wav"></audio></main>
+<main><div class="friend ru"></div><div class="friend en"></div><h1 aria-live="polite">Привет!</h1><p>Две раскладки. Один правый Option.</p><button>⌥ Option</button><small>Нажми, чтобы попробовать</small><label class="sound"><input type="checkbox" checked id="sound">Звук клавиши</label><audio preload="auto" src="switch.wav?v=13"></audio></main>
 <section><h2>Под самой чёлкой</h2><img src="duo.gif" alt="Розовый персонаж для RU и голубой для EN"><p>Короткое нажатие правого Option меняет раскладку. Если удерживать клавишу, привычные сочетания продолжают работать.</p><small>Цвета и звук можно изменить в меню PinkSwitch.</small></section>
 <section id="install" style="background:white"><h2>PinkSwitch для Mac</h2><p>Открой образ и перетащи PinkSwitch в «Программы». При первом запуске разреши приложению управлять Mac, чтобы оно распознавало правый Option.</p>
-<a style="width:fit-content;margin:30px auto" href="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.2/PinkSwitch-2.1.2-Drag.dmg">Скачать 2.1.2 · Бета ↓</a>
+<a style="width:fit-content;margin:30px auto" href="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.3/PinkSwitch-2.1.3-Drag.dmg">Скачать 2.1.3 · Бета ↓</a>
 <small>macOS 12 и новее · Intel и Apple Silicon</small>
 <p style="font-size:15px;color:#625e70">Тестовая версия без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск. После обновления может понадобиться повторное разрешение.</p>
 <a style="display:inline;color:inherit;background:none;text-decoration:underline" href="https://github.com/koskov-space/PinkSwitch-Releases/releases">Все версии на GitHub ↗</a></section>
 <script>
 const key=document.querySelector('button')
 const clip=document.querySelector('audio'), sound=document.querySelector('#sound')
-clip.volume=.45
+clip.volume=.7
 key.onclick=()=>{
 if(sound.checked){
 clip.currentTime=0
