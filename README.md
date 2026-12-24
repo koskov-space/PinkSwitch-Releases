@@ -26,7 +26,7 @@
 
 Короткое нажатие правого Option переключает RU ↔ EN. Если удерживать клавишу, привычные сочетания продолжают работать. Цвет и длительность капсулы настраиваются через шарик в строке меню. При переключении звучит фирменный щелчок PinkSwitch.
 
-**[Скачать PinkSwitch 2.1.3 для тестирования](https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.3/PinkSwitch-2.1.3-Drag.dmg)** · macOS 12+ · Intel и Apple Silicon
+**[Скачать PinkSwitch 2.1.4 для тестирования](https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.4/PinkSwitch-2.1.4-Drag.dmg)** · macOS 12+ · Intel и Apple Silicon
 
 ### Важно перед установкой
 
@@ -66,7 +66,7 @@ PinkSwitch перехватывает короткое нажатие право
 
 ### Обновления
 
-Версия 2.0.x требует ручной установки 2.1.3. Начиная с 2.1.0, PinkSwitch ежедневно проверяет обновления через GitHub. В меню можно отключить проверку или запустить её вручную. Установка требует подтверждения.
+Версия 2.0.x требует ручной установки 2.1.4. Начиная с 2.1.0, PinkSwitch ежедневно проверяет обновления через GitHub. В меню можно отключить проверку или запустить её вручную. Установка требует подтверждения.
 
 Это тестовый канал. Подписи Sparkle защищают ленту и архив обновления. ZIP предназначен для Sparkle, для первой установки выберите DMG.
 
@@ -80,7 +80,7 @@ PinkSwitch перехватывает короткое нажатие право
 
 A short tap of the right Option key switches RU ↔ EN. Hold the key and your usual shortcuts still work. Capsule color and duration can be changed from the ball in the menu bar. Layout switches play the original PinkSwitch click.
 
-**[Download PinkSwitch 2.1.3 for testing](https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.3/PinkSwitch-2.1.3-Drag.dmg)** · macOS 12+ · Intel and Apple Silicon
+**[Download PinkSwitch 2.1.4 for testing](https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.4/PinkSwitch-2.1.4-Drag.dmg)** · macOS 12+ · Intel and Apple Silicon
 
 ### Before you install
 
@@ -120,7 +120,7 @@ After a Sparkle update, macOS may ask for Accessibility again. Open System Setti
 
 ### Updates
 
-Version 2.0.x needs a manual install of 2.1.3. From 2.1.0 onward, PinkSwitch checks GitHub for updates every day. You can turn checks off or run one from the menu. Installing an update still asks for confirmation.
+Version 2.0.x needs a manual install of 2.1.4. From 2.1.0 onward, PinkSwitch checks GitHub for updates every day. You can turn checks off or run one from the menu. Installing an update still asks for confirmation.
 
 This is a test channel. Sparkle signatures protect the feed and the update archive. The ZIP is for Sparkle. For a first install, choose the DMG.
 
