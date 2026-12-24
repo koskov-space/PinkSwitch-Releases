@@ -34,6 +34,15 @@ section p{max-width:510px;font-size:18px;line-height:1.5;margin:24px auto}
 @keyframes tint{0%,7%,67%,100%{opacity:0}17%,57%{opacity:1}}
 @keyframes label{0%,14%,48%,100%{opacity:0}20%,39%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.friend:after{transition:none}.hud,.hud *,.gem:before{animation:none}.gem:before,.hud span:first-child{opacity:0}}
+#install details{max-width:510px;margin:16px auto 0;text-align:left;color:#494756}
+#install summary{cursor:pointer;font-weight:600;color:#191821;text-align:center;list-style:none}
+#install summary::-webkit-details-marker{display:none}
+#install summary:after{content:" ↓";color:#716d79;font-weight:500}
+#install details[open] summary:after{content:" ↑"}
+#install details[open] summary{margin-bottom:10px}
+#install details ol{margin:10px 0 0;padding-left:22px;font-size:15px;line-height:1.5}
+#install details p{font-size:15px;line-height:1.5;margin:10px 0 0;max-width:none;color:#625e70}
+#install .all-versions{display:inline-block;padding:0;margin:22px auto 0;color:inherit;background:none;text-decoration:underline}
 </style>
 <nav><img src="duo1.svg" alt="">PinkSwitch<a href="#install">Скачать бету ↓</a></nav>
 <main><div class="friend ru"></div><div class="friend en"></div><h1 aria-live="polite">Привет!</h1><p>Две раскладки. Один правый Option.</p><button>⌥ Option</button><small>Нажми, чтобы попробовать</small><label class="sound"><input type="checkbox" checked id="sound">Звук клавиши</label><audio preload="auto" src="switch.wav?v=13"></audio></main>
@@ -42,8 +51,27 @@ section p{max-width:510px;font-size:18px;line-height:1.5;margin:24px auto}
 <section id="install" style="background:white"><h2>PinkSwitch для Mac</h2><p>Открой образ и перетащи PinkSwitch в «Программы». При первом запуске разреши приложению управлять Mac, чтобы оно распознавало правый Option.</p>
 <a style="width:fit-content;margin:30px auto" href="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.3/PinkSwitch-2.1.3-Drag.dmg">Скачать 2.1.3 · Бета ↓</a>
 <small>macOS 12 и новее · Intel и Apple Silicon</small>
-<p style="font-size:15px;color:#625e70">Тестовая версия без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск. После обновления может понадобиться повторное разрешение.</p>
-<a style="display:inline;color:inherit;background:none;text-decoration:underline" href="https://github.com/koskov-space/PinkSwitch-Releases/releases">Все версии на GitHub ↗</a></section>
+<p style="font-size:15px;color:#625e70">Тестовая версия без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск. Не отключай защиту Mac. После обновления может понадобиться повторное разрешение.</p>
+<details><summary>Если Mac не открывает PinkSwitch</summary>
+<p>Это ожидаемо: бета без Developer ID и нотариализации. Защиту Mac отключать не нужно.</p>
+<ol>
+<li>Открой PinkSwitch из «Программ» и закрой предупреждение. Не перемещай приложение в Корзину.</li>
+<li>Открой «Системные настройки» → «Конфиденциальность и безопасность».</li>
+<li>Прокрути вниз до раздела «Безопасность». Если видишь кнопку «Открыть», нажми её. Затем нажми «Всё равно открыть».</li>
+<li>Введи пароль Mac и подтверди «Открыть».</li>
+</ol>
+<p>На macOS 15 Sequoia правый клик → «Открыть» больше не снимает блокировку. Если кнопки нет, снова открой PinkSwitch и вернись в настройки: она доступна около часа.</p>
+</details>
+<details><summary>Разрешение «Универсальный доступ»</summary>
+<p>PinkSwitch перехватывает короткое нажатие правого Option. Для этого macOS просит «Универсальный доступ». Приложение работает офлайн, без телеметрии. В сеть оно ходит только когда Sparkle проверяет обновления на GitHub.</p>
+<ol>
+<li>В запросе нажми «Открыть Системные настройки». Или открой «Конфиденциальность и безопасность» → «Универсальный доступ».</li>
+<li>Включи PinkSwitch и подтверди паролем.</li>
+<li>Если приложения нет в списке, нажми «+» и выбери его в «Программах».</li>
+</ol>
+<p>После обновления через Sparkle macOS может снова попросить это разрешение. Снова включи PinkSwitch в том же списке. Если Option не работает, выключи и включи его ещё раз или удали запись и добавь приложение заново.</p>
+</details>
+<a class="all-versions" href="https://github.com/koskov-space/PinkSwitch-Releases/releases">Все версии на GitHub ↗</a></section>
 <script>
 const friends=[...document.querySelectorAll('.friend')]
 const reduce=matchMedia('(prefers-reduced-motion: reduce)')
