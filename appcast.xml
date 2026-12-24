@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>PinkSwitch</title>
+        <sparkle:bundleIdentifier>local.pinkswitch.app</sparkle:bundleIdentifier>
+        <item>
+            <title>2.1.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:38:30 +0500</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Обновления прямо из PinkSwitch</h3>
+<p>Программа проверяет наличие новых версий раз в сутки. В меню можно отключить ежедневную проверку или выбрать «Проверить обновления…».</p>
+<p>Установка начинается после подтверждения. После обновления macOS может повторно запросить доступ для правого Option.</p>
+]]></description>
+            <enclosure url="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.0/PinkSwitch-2.1.0.zip" length="2272079" type="application/octet-stream" sparkle:edSignature="CNM3NX8MJ/b3kZyozMWgrjn5OBNNtjiVD8GELDtG8MlwZnXucBCmbFM40veAfcXzu2ze8WZus7vzEJiLlmuACg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: P2qtJDXD3hUOIfzjC15GbG+L+orSkQxOSLDGySuhGlie18zAgjFToQ6j1lxPjXb92aYwZVjHmh24UUcjKJxaCA==
+length: 1722
+-->
