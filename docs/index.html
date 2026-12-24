@@ -8,25 +8,71 @@ button{margin:auto;cursor:pointer;background:white;border:1px solid #efedf0;box-
 button:active{transform:translateY(4px)}small{display:block;color:#716d79;margin-top:26px}
 .friend{position:absolute;top:50%;width:min(27vw,46vh);aspect-ratio:1;border-radius:50%;z-index:-1;transition:transform .65s cubic-bezier(.22,.86,.27,1.08)}
 .friend:before{content:'';position:absolute;inset:0;border-radius:50%;background:radial-gradient(var(--c) 6%,var(--d) 49%,transparent 71%);filter:blur(6px)}
-.friend:after{content:'';position:absolute;top:41%;left:54%;width:7%;height:14%;border-radius:50px;background:white;box-shadow:min(3.1vw,5.28vh) 0 white}
+.friend:after{transform:translate3d(var(--x,0%),var(--y,0%),0);transition:transform .13s ease-out;content:'';position:absolute;top:41%;left:54%;width:7%;height:14%;border-radius:50px;background:white;box-shadow:min(3.1vw,5.28vh) 0 white}
 .ru{left:2%;--c:#ff428e;--d:#ff92ce;transform:translateY(-46%) rotate(14deg)}
 .en{right:2%;--c:#2489ff;--d:#79d7ff;transform:translateY(-30%) rotate(-18deg) scale(.8)}
 .en:after{left:28%}.english .ru{transform:translateY(-30%) rotate(18deg) scale(.8)}.english .en{transform:translateY(-46%) rotate(-14deg)}
-section{padding:70px 20px 96px;background:#faf9fc}section img{width:min(100%,520px);border-radius:24px}h2{font-size:clamp(30px,4vw,54px);letter-spacing:-.045em;margin:0 auto 30px}
+section{padding:70px 20px 96px;background:linear-gradient(white,#faf9fc 22%,#faf9fc 68%,white)}h2{font-size:clamp(30px,4vw,54px);letter-spacing:-.045em;margin:0 auto 30px}
 section p{max-width:510px;font-size:18px;line-height:1.5;margin:24px auto}
 @media(max-width:720px){nav{font-size:18px;padding:20px 5%}a{padding:12px;font-size:13px}main{min-height:calc(100svh - 84px);padding:30px 0 calc(43vw + 30px)}.friend{width:43vw;top:auto;bottom:3%;translate:0 20%}.friend:after{box-shadow:5vw 0 white}p{margin-bottom:28px}}
 @media(prefers-reduced-motion:reduce){.friend{transition:none}}
 .sound{display:flex;align-items:center;gap:8px;font-size:14px;color:#494756;cursor:pointer;margin-top:18px}.sound input{accent-color:#ea408e;width:17px;height:17px}
+.display{position:relative;width:min(100%,520px);aspect-ratio:370/142;margin:auto;border-radius:24px;overflow:hidden;background:linear-gradient(115deg,#fbd7ea,#e4d7ef 45%,#bde9ff);container-type:inline-size}
+.display:before{content:'';position:absolute;inset:0;background:linear-gradient(#ffffff25,transparent 38%)}
+.notch{position:relative;z-index:1;margin:auto;width:43.24%;height:22.54%;background:#09090c;border-radius:0 0 15px 15px}
+.notch:before{content:'';position:absolute;left:49%;top:32%;width:2.5%;aspect-ratio:1;border-radius:50%;background:#162033}
+.hud{margin:2% auto 0;width:36.76%;aspect-ratio:136/56;background:linear-gradient(#292930,#0c0c14);border-radius:100px;box-shadow:0 5px 16px #26224133;display:flex;align-items:center;color:white;font-size:clamp(14px,4.9cqw,26px);font-weight:600;animation:reveal 1.65s infinite}
+.hud span{width:50%;animation:label 3.3s infinite}
+.hud span:nth-child(2){animation-delay:-1.65s}
+.gem{position:absolute;left:3.68%;top:9%;width:47%;height:82%;border-radius:100px;background:linear-gradient(#ffadda,#ff4695,#ff9dcc);animation:slide 3.3s infinite}
+.gem:before,.gem:after{content:'';position:absolute;inset:0;border-radius:inherit}
+.gem:before{background:linear-gradient(#94d9ff,#269fff,#91cfff);animation:tint 3.3s infinite}
+.gem:after{inset:32% auto auto 31%;width:14%;height:36%;background:white;box-shadow:4.1cqw 0 white}
+.hud{position:relative}
+@keyframes reveal{0%,95%,100%{opacity:0;transform:translateY(-105%) scale(.8)}20%{opacity:1;transform:translateY(3%) scale(1.015)}28%,72%{opacity:1;transform:none}}
+@keyframes slide{0%,7%,70%,100%{transform:none}12%{transform:translateX(48%) scale(1.14,.91)}18%{transform:translateX(100%)}21%,57%{transform:translateX(97%)}62%{transform:translateX(48%) scale(1.14,.91)}68%{transform:translateX(-3%)}}
+@keyframes tint{0%,7%,67%,100%{opacity:0}17%,57%{opacity:1}}
+@keyframes label{0%,14%,48%,100%{opacity:0}20%,39%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.friend:after{transition:none}.hud,.hud *,.gem:before{animation:none}.gem:before,.hud span:first-child{opacity:0}}
 </style>
 <nav><img src="duo1.svg" alt="">PinkSwitch<a href="#install">Скачать бету ↓</a></nav>
 <main><div class="friend ru"></div><div class="friend en"></div><h1 aria-live="polite">Привет!</h1><p>Две раскладки. Один правый Option.</p><button>⌥ Option</button><small>Нажми, чтобы попробовать</small><label class="sound"><input type="checkbox" checked id="sound">Звук клавиши</label><audio preload="auto" src="switch.wav?v=13"></audio></main>
-<section><h2>Под самой чёлкой</h2><img src="duo.gif" alt="Розовый персонаж для RU и голубой для EN"><p>Короткое нажатие правого Option меняет раскладку. Если удерживать клавишу, привычные сочетания продолжают работать.</p><small>Цвета и звук можно изменить в меню PinkSwitch.</small></section>
+<section><h2>Под самой чёлкой</h2><div class="display" role="img" aria-label="Розовый персонаж для RU и голубой для EN">
+<div class="notch"></div><div class="hud"><span>EN</span><span>RU</span><div class="gem"></div></div></div><p>Короткое нажатие правого Option меняет раскладку. Если удерживать клавишу, привычные сочетания продолжают работать.</p><small>Цвета и звук можно изменить в меню PinkSwitch.</small></section>
 <section id="install" style="background:white"><h2>PinkSwitch для Mac</h2><p>Открой образ и перетащи PinkSwitch в «Программы». При первом запуске разреши приложению управлять Mac, чтобы оно распознавало правый Option.</p>
 <a style="width:fit-content;margin:30px auto" href="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.3/PinkSwitch-2.1.3-Drag.dmg">Скачать 2.1.3 · Бета ↓</a>
 <small>macOS 12 и новее · Intel и Apple Silicon</small>
 <p style="font-size:15px;color:#625e70">Тестовая версия без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск. После обновления может понадобиться повторное разрешение.</p>
 <a style="display:inline;color:inherit;background:none;text-decoration:underline" href="https://github.com/koskov-space/PinkSwitch-Releases/releases">Все версии на GitHub ↗</a></section>
 <script>
+const friends=[...document.querySelectorAll('.friend')]
+const reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let pointer=null, frame=0
+function gaze(){
+  frame=0
+  const boxes=friends.map(f=>{
+    const m=new DOMMatrix(getComputedStyle(f).transform)
+    return [f.getBoundingClientRect(),Math.atan2(m.b,m.a)]
+  })
+  friends.forEach((f,i)=>{
+    const [b,angle]=boxes[i]
+    const dx=pointer&&!reduce.matches?pointer.clientX-b.left-b.width/2:0
+    const dy=pointer&&!reduce.matches?pointer.clientY-b.top-b.height/2:0
+    const d=Math.hypot(dx,dy,110)
+    f.style.setProperty('--x',155*(dx*Math.cos(angle)+dy*Math.sin(angle))/d+'%')
+    f.style.setProperty('--y',78*(dy*Math.cos(angle)-dx*Math.sin(angle))/d+'%')
+  })
+}
+function update(){if(!frame)frame=requestAnimationFrame(gaze)}
+function reset(){pointer=null;update()}
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){pointer=e;update()}},{passive:true})
+document.documentElement.addEventListener('pointerleave',reset)
+addEventListener('blur',reset)
+addEventListener('scroll',update,{passive:true})
+addEventListener('resize',update)
+reduce.addEventListener('change',update)
+friends.forEach(f=>f.addEventListener('transitionend',e=>{if(!e.pseudoElement)update()}))
+
 const key=document.querySelector('button')
 const clip=document.querySelector('audio'), sound=document.querySelector('#sound')
 clip.volume=.7
