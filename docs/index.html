@@ -1,0 +1,44 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PinkSwitch — смена раскладки на Mac</title>
+<link rel="icon" href="duo1.svg"><style>
+*{box-sizing:border-box}body{margin:0;color:#191821;background:linear-gradient(#e4f4ff,white 42%);font:500 16px system-ui;min-height:100vh;text-align:center;overflow-x:hidden}nav,a,button{display:flex;align-items:center;gap:10px}nav{padding:30px 6%;font-size:22px;letter-spacing:-1px;font-weight:700}nav img{width:44px}a{margin-left:auto;background:#18171e;color:white;border-radius:40px;padding:14px 22px;font-size:15px;text-decoration:none;letter-spacing:0}main{position:relative;isolation:isolate;display:grid;align-content:center;justify-items:center;min-height:calc(100vh - 104px);min-height:calc(100svh - 104px);padding:56px 0 90px}
+body{background:linear-gradient(#e4f4ff,white 72vh) no-repeat}
+h1{font-size:clamp(54px,9vw,138px);letter-spacing:-.055em;margin:0;line-height:1.16;font-weight:650}
+p{font-size:clamp(17px,1.8vw,26px);letter-spacing:-.025em;margin:16px auto 42px}
+button{margin:auto;cursor:pointer;background:white;border:1px solid #efedf0;box-shadow:0 6px 0 #eeeef2,0 16px 32px #32204717;border-radius:24px;padding:18px 26px;color:inherit;font:500 22px system-ui}
+button:active{transform:translateY(4px)}small{display:block;color:#716d79;margin-top:26px}
+.friend{position:absolute;top:50%;width:min(27vw,46vh);aspect-ratio:1;border-radius:50%;z-index:-1;transition:transform .65s cubic-bezier(.22,.86,.27,1.08)}
+.friend:before{content:'';position:absolute;inset:0;border-radius:50%;background:radial-gradient(var(--c) 6%,var(--d) 49%,transparent 71%);filter:blur(6px)}
+.friend:after{content:'';position:absolute;top:41%;left:54%;width:7%;height:14%;border-radius:50px;background:white;box-shadow:min(3.1vw,5.28vh) 0 white}
+.ru{left:2%;--c:#ff428e;--d:#ff92ce;transform:translateY(-46%) rotate(14deg)}
+.en{right:2%;--c:#2489ff;--d:#79d7ff;transform:translateY(-30%) rotate(-18deg) scale(.8)}
+.en:after{left:28%}.english .ru{transform:translateY(-30%) rotate(18deg) scale(.8)}.english .en{transform:translateY(-46%) rotate(-14deg)}
+section{padding:70px 20px 96px;background:#faf9fc}section img{width:min(100%,520px);border-radius:24px}h2{font-size:clamp(30px,4vw,54px);letter-spacing:-.045em;margin:0 auto 30px}
+section p{max-width:510px;font-size:18px;line-height:1.5;margin:24px auto}
+@media(max-width:720px){nav{font-size:18px;padding:20px 5%}a{padding:12px;font-size:13px}main{min-height:calc(100svh - 84px);padding:30px 0 calc(43vw + 30px)}.friend{width:43vw;top:auto;bottom:3%;translate:0 20%}.friend:after{box-shadow:5vw 0 white}p{margin-bottom:28px}}
+@media(prefers-reduced-motion:reduce){.friend{transition:none}}
+.sound{display:flex;align-items:center;gap:8px;font-size:14px;color:#494756;cursor:pointer;margin-top:18px}.sound input{accent-color:#ea408e;width:17px;height:17px}
+</style>
+<nav><img src="duo1.svg" alt="">PinkSwitch<a href="#install">Скачать бету ↓</a></nav>
+<main><div class="friend ru"></div><div class="friend en"></div><h1 aria-live="polite">Привет!</h1><p>Две раскладки. Один правый Option.</p><button>⌥ Option</button><small>Нажми, чтобы попробовать</small><label class="sound"><input type="checkbox" checked id="sound">Звук клавиши</label><audio preload="auto" src="switch.wav"></audio></main>
+<section><h2>Под самой чёлкой</h2><img src="duo.gif" alt="Розовый персонаж для RU и голубой для EN"><p>Короткое нажатие правого Option меняет раскладку. Если удерживать клавишу, привычные сочетания продолжают работать.</p><small>Цвета и звук можно изменить в меню PinkSwitch.</small></section>
+<section id="install" style="background:white"><h2>PinkSwitch для Mac</h2><p>Открой образ и перетащи PinkSwitch в «Программы». При первом запуске разреши приложению управлять Mac, чтобы оно распознавало правый Option.</p>
+<a style="width:fit-content;margin:30px auto" href="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.2/PinkSwitch-2.1.2-Drag.dmg">Скачать 2.1.2 · Бета ↓</a>
+<small>macOS 12 и новее · Intel и Apple Silicon</small>
+<p style="font-size:15px;color:#625e70">Тестовая версия без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск. После обновления может понадобиться повторное разрешение.</p>
+<a style="display:inline;color:inherit;background:none;text-decoration:underline" href="https://github.com/koskov-space/PinkSwitch-Releases/releases">Все версии на GitHub ↗</a></section>
+<script>
+const key=document.querySelector('button')
+const clip=document.querySelector('audio'), sound=document.querySelector('#sound')
+clip.volume=.45
+key.onclick=()=>{
+if(sound.checked){
+clip.currentTime=0
+clip.play().catch(err=>{if(err.name!=='AbortError')document.querySelector('main small').textContent='Для звука нажми кнопку Option на странице'})
+}
+document.querySelector('h1').textContent=document.body.classList.toggle('english')?'Hello!':'Привет!'
+}
+let armed=false,pressTime=0
+onkeydown=e=>{if(e.repeat)return;pressTime=performance.now();armed=e.code==='AltRight'&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey}
+onblur=()=>armed=false
+onkeyup=e=>{if(armed&&performance.now()-pressTime<400&&e.code==='AltRight')key.click();armed=false}
+</script></html>

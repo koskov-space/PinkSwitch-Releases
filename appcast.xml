@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>PinkSwitch</title>
         <sparkle:bundleIdentifier>local.pinkswitch.app</sparkle:bundleIdentifier>
         <item>
-            <title>2.1.1</title>
-            <pubDate>Thu, 24 Dec 2026 15:56:14 +0500</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <title>2.1.2</title>
+            <pubDate>Thu, 24 Dec 2026 16:24:11 +0500</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>PinkSwitch 2.1.1 · тестовая версия</h3>
-<p>Для первой установки перетащите PinkSwitch в Applications. Через меню обновления приложение остаётся в своей папке. Обновлена поддержка автозапуска из /Applications.</p>
-<p>Локальная подпись без Developer ID, нотариализации и Hardened Runtime. macOS может повторно запросить разрешение на управление устройством.</p>
+            <description><![CDATA[<h3>PinkSwitch 2.1.2 · тестовая версия</h3>
+<p>Обновили цвета окна приветствия и индикатора раскладки. При смене языка звучит мягкий щелчок. В меню его можно отключить или выбрать свой звук.</p>
+<p>Сборка без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск или повторно запросить разрешение на управление Mac.</p>
 ]]></description>
-            <enclosure url="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.1/PinkSwitch-2.1.1.zip" length="2276341" type="application/octet-stream" sparkle:edSignature="YGHP01gM9+bPGL+BJS7/zFNtTCUgTuKoQ78agfJ0BVeUzUZtmw1QEySxiPxSa+CL/KbVhzfapbg5Oa11nanwBA=="></enclosure>
+            <enclosure url="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.2/PinkSwitch-2.1.2.zip" length="1922205" type="application/octet-stream" sparkle:edSignature="PmK3w6EjmXjSNld+klxuwbi533cxqReXgfJYFYHOx/3VJ3RgLQPaLuLLc5a+fkm+HYXjUphk27rX8pE3Mn27BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Go2wYQKBCtooMekHp1Dbbw9UQjGn14NVBQralCYpxV199Q30DsNqzgCLKOBjNv9C3Pv9gxrjEY+QOGas2jC1DA==
-length: 1771
+edSignature: a4gHiJFhhsApK8qs5TKmftSKB1wMs8+L/nEOZweKlMZ+jzl0Gyw+cJpryVPBRaXAqHpvyn+PEONci/AEk08LBg==
+length: 1767
 -->
