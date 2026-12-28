@@ -5,20 +5,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>PinkSwitch</title>
         <sparkle:bundleIdentifier>local.pinkswitch.app</sparkle:bundleIdentifier>
         <item>
-            <title>2.1.4</title>
-            <pubDate>Fri, 25 Dec 2026 00:42:47 +0500</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>2.1.4</sparkle:shortVersionString>
+            <title>2.1.5</title>
+            <pubDate>Tue, 29 Dec 2026 01:59:09 +0500</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>2.1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>PinkSwitch 2.1.4 · Новое меню и нативный автозапуск / New menu &amp; native Login Items</h3>
-<p>Компактное меню в строке меню с иконками SF Symbols, убраны лишние пункты («Выбрать звук…» и ежедневный чекбокс обновлений — Sparkle проверяет обновления в фоне). На macOS 13+ автозапуск переведён на системный SMAppService («Объекты входа»).</p>
-<p>Compact menubar menu with SF Symbols, removed redundant items (custom sound picker and daily update toggle; Sparkle continues checking in the background). On macOS 13+, launch-at-login now uses native SMAppService (Login Items).</p>
-<p>Сборка без Developer ID, нотариализации и Hardened Runtime. macOS может заблокировать запуск или повторно запросить разрешение «Универсальный доступ».</p>
+            <description><![CDATA[<h3>PinkSwitch 2.1.5</h3>
+<ul>
+<li>Исправили перенос автозапуска на macOS 13 и новее.</li>
+<li>Убрали ожидание системных команд при открытии настроек.</li>
+<li>Сохранили выбор фоновой проверки обновлений и ранее настроенный звук.</li>
+<li>Добавили проверки перед удалением приложения.</li>
+<li>Исправили номер версии на приветственном экране.</li>
+</ul>
+<h3>English</h3>
+<ul>
+<li>Fixed login item migration on macOS 13 and later.</li>
+<li>Moved login item checks off the main thread.</li>
+<li>Preserved the automatic update check preference and previously saved sounds.</li>
+<li>Added safety checks before uninstalling.</li>
+<li>Corrected the version shown on the welcome screen.</li>
+</ul>
+<p>Тестовая сборка без Developer ID, нотариализации и Hardened Runtime. macOS может повторно запросить разрешение «Универсальный доступ».</p>
 ]]></description>
-            <enclosure url="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.4/PinkSwitch-2.1.4.zip" length="1945341" type="application/octet-stream" sparkle:edSignature="d8RFAEZF/aSH4rwPr+IeFbwmO4+BfaWAv7+O6Vmqd1xpkYj0NnWvyoxpkazS6U8FW5O/EDfpPOTwtFeQGHtnAg=="></enclosure>
+            <enclosure url="https://github.com/koskov-space/PinkSwitch-Releases/releases/download/v2.1.5/PinkSwitch-2.1.5.zip" length="1957348" type="application/octet-stream" sparkle:edSignature="dPtmSbYrsX4zkruEneb4w2NdsMTKrzUgHVOqdxRdxSfF/dmo1AGemwWEtFEvin3RJr2KBd0JVRYh2Khm0fOlCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: F7I4ahkC3GQ5S9aumHyOIq7Rm61TgIorxSbkUmvCDrZcehMuA4GKXPqohDsXGxPQLrpoaEnkSObcYYYrqazQCQ==
-length: 2230
+edSignature: XrDdm4tjsNByorct6CR1i+4yyESAM2Gj6ItMSmF6wsyDN+W9gYYiHyuEupMbuSCJBW2lwsg7NkDgwHQhETG0Cw==
+length: 2338
 -->
